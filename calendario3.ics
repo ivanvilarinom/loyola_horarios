@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261106T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261106T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:1f308914-e449-4a29-80b6-71ee436dc93a@1f30.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270510T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270510T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:937f763d-1bbc-42e2-b309-8841405747df@937f.org
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260907T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260907T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:f6cf3ddc-8e27-43c7-aa13-edac7d8907f9@f6cf.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
@@ -23,1711 +15,15 @@ DTEND:20270503T123000Z
 LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
 DTSTART:20270503T103000Z
 SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:c38eef44-146c-4813-b419-51914bec6fa9@c38e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270217T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270217T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:d0bdc693-4091-47e1-97c4-96aef4706128@d0bd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270614T123000Z
-LOCATION:No Location
-DTSTART:20270614T073000Z
-SUMMARY:Examen de Informática Industrial y Comunicaciones en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:fef8e219-1c02-4c03-8d43-c14423d33014@fef8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261006T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261006T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:6ba7cb64-9ad9-40fa-af38-d08f5350f6e9@6ba7.org
+UID:9c9478ae-442b-4c36-b862-76816028949f@9c94.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261008T103000Z
+DTEND:20261106T113000Z
 LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261008T083000Z
+DTSTART:20261106T093000Z
 SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:c8ace36d-3f85-4502-b12d-c3b2f68745fa@c8ac.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260921T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260921T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:a8ea4ed7-3e9d-4ef2-929e-e12935cd8f7a@a8ea.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261020T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261020T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:60934eec-57a6-4cba-ac8c-a33159122714@6093.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270426T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270426T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:9dfdf448-7da1-4987-b3eb-e4c469057bc8@9dfd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20261207T230000Z
-LOCATION:No Location
-DTSTART:20261206T000000Z
-SUMMARY:Día de la Constitución - Fiesta Nacional
-UID:f0c5d4da-2b73-494d-8ba1-e191aa3a4828@f0c5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270401T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270401T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:9db32de2-fc36-4221-a85c-725ac3187cd0@9db3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270402T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270402T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:a6e43ba5-9bd5-44f8-9d0b-325f0c14aafd@a6e4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261123T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261123T093000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:61a1be49-d51b-484a-a1d9-04bdbc976ef8@61a1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261014T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261014T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:4804513c-5edf-4f72-af2c-3992b335bf37@4804.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261030T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261030T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:bb5f977c-5a08-45d9-b3fc-369fbd415f2b@bb5f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270427T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270427T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:c17910a6-dcab-4de8-ab3f-2df413187aa2@c179.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270106T230000Z
-LOCATION:No Location
-DTSTART:20261223T000000Z
-SUMMARY:Periodo vacacional de Navidad
-UID:118299be-4440-452b-bca9-044c83f139e8@1182.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270316T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270316T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:9bf232b3-4391-4b9c-ad02-9cf0e2cba028@9bf2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270318T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270318T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:ff08f3c7-6dd2-4c95-9d79-9ac10a53d5fa@ff08.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270203T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270203T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:a1f6db37-c129-43f6-8c88-cbb5776034a2@a1f6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270408T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270408T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:23f3187b-92e2-45bb-af66-248536822046@23f3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260914T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260914T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:f1817114-4211-4a77-b5da-7970660cef28@f181.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260918T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260918T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:a890285a-8627-4e25-bcd6-b736d8b3b8a4@a890.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270407T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270407T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:9d64880e-5faa-4d53-9894-50db28bd5f22@9d64.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270224T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270224T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:971394a8-2d39-4b69-a0ca-4e5e8f089401@9713.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261026T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261026T093000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:91a70f00-042f-46d3-9df5-1faac993dc65@91a7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261118T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261118T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:273c44cd-f181-4431-b543-cea6a4544d40@273c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270301T230000Z
-LOCATION:No Location
-DTSTART:20270228T000000Z
-SUMMARY:Día de Andalucía - Fiesta Autonómica
-UID:cb2e2122-a923-40d4-ba95-bfc32cec33f7@cb2e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261125T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261125T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:216e4785-9cc0-46b9-af42-d1de332a5abf@216e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261007T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261007T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:e7663910-de6b-46a7-be05-c43b52a3f5c7@e766.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261021T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261021T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:c5bcb8b3-0ac0-4f7f-ba94-0b2472ec0b4c@c5bc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260909T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260909T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:76677165-00c2-4887-9246-c7c1a3217afb@7667.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261109T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261109T093000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:05dc5e61-fed5-4001-8047-7b0e553330a8@05dc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270419T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270419T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:297fde26-9932-4922-948b-2d8c2aaa483a@297f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270405T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270405T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:70e3f1c9-01b7-484d-b270-b9f1a0b98f18@70e3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270216T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270216T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:cccb3dc5-3c3a-47ca-8ebc-5547ad9dc8d1@cccb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270303T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270303T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:afda5a12-5ad8-4741-ab82-5f7938454046@afda.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261009T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261009T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:a62a2afb-aa97-4cdd-a94e-13ba80e7b119@a62a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261001T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261001T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:03ae2c15-dce3-4d4a-85a6-ceb4e7c6597b@03ae.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270422T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270422T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:f318e5e2-b992-41d5-8c30-62299fe60c38@f318.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260922T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260922T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:961c0362-0287-4f67-adea-a02908ba03a8@961c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270202T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270202T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:621f7493-62c3-4079-8f9f-b98607c9f8e6@621f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270317T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270317T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:317a6419-01f4-45b2-85fd-0c296344775d@317a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270309T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270309T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:169f2e9a-3af1-426c-a841-005560431be8@169f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270224T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270224T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:98f2cc46-166b-4bf9-aac6-2ae275d2cefa@98f2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270514T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270514T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:668736c0-25fe-429c-91b0-9ca764e251dd@6687.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260929T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260929T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:9ce07474-3f69-48af-bf7a-5264cd91aa9d@9ce0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270208T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270208T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:23562670-b0f4-4d8f-9857-5b46c01876c3@2356.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20260903T220000Z
-LOCATION:No Location
-DTSTART:20260903T000000Z
-SUMMARY:Jornadas de Bienvenida- Grados
-UID:2f33f250-fbae-4251-a74f-220451fa55de@2f33.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261130T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261130T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:71467599-70d7-451f-a660-04247c1e6355@7146.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261123T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261123T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:af47339d-9901-4bed-a0c7-ca8b7bb57e3e@af47.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261111T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261111T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:0179e52a-f1cf-4c95-a09f-2fd4280c289c@0179.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270328T220000Z
-LOCATION:No Location
-DTSTART:20270322T000000Z
-SUMMARY:Vacaciones de Semana Santa
-UID:336562cd-1cf7-4923-888a-0914f8af86f4@3365.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260923T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260923T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:ad9453ca-e6f3-4aaa-bd63-c81a3e0e8c9c@ad94.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261103T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261103T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:d133bf39-a263-4559-9a0e-38f4a990b624@d133.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270504T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270504T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:55ec77b4-6922-4e04-91a6-7f0f46aaa7ab@55ec.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270310T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270310T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:b03fe920-2588-44aa-8c5c-3f613b13c1b1@b03f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270430T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270430T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:e2f857f0-39ff-482b-920b-c30a1dba21a7@e2f8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270222T133000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270222T113000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:28078c38-6da6-4580-8a49-86e99af1d134@2807.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270401T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270401T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:b5119205-3c2e-4ac8-87cb-4f8f630f3d08@b511.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261201T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261201T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:b45e8377-23ed-4c7e-ac25-d7561455a29a@b45e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: Práctica \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: True\nExam: False
-DTEND:20261007T083000Z
-LOCATION:Aula Informática C1.08 (Edificio Central - Campus Sevilla)
-DTSTART:20261007T063000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula Informática C1.08 (Edificio Central - Campus Sevilla) 
-UID:3a4263d0-1ea3-44b1-b207-174387829bc8@3a42.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270304T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270304T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:c984d392-0097-4afd-82ec-f4e66c9e557f@c984.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20261012T220000Z
-LOCATION:No Location
-DTSTART:20261012T000000Z
-SUMMARY:Festividad de Nuestra Señora del Pilar - Fiesta Nacional
-UID:01c905b5-0309-4c06-9d74-ba1af9e00b87@01c9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270426T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270426T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:170e4e71-da10-4961-9e16-3e69b646939a@170e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270318T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270318T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:3ba2d57c-fedc-4ef2-9f34-ad2db71a4eb9@3ba2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261125T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261125T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:70ca9917-9b4f-4251-b160-12398e95256e@70ca.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270429T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270429T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:1ac3a2e0-f0ac-4f2a-9246-39aca88f75da@1ac3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261204T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261204T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:f80a0d1c-616d-4182-a90d-95c1e1b29d7b@f80a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270222T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270222T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:65250f7a-36f4-4258-b79c-9d3a269f03eb@6525.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270223T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270223T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:29251a9d-6f6c-44e4-be7a-7ba7ae37fe3a@2925.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261112T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261112T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:01fd4bcd-6efe-470a-ab2d-56cc7eddcf14@01fd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270108T173000Z
-LOCATION:No Location
-DTSTART:20270108T143000Z
-SUMMARY:Examen de Tecnologías de Fabricación en aulas Aula Informática A-1.02\, Aula Informática C1.06 Mac\, Aula Informática C1.08\, Aula Informática C1.09\, Aula Informática C1.10  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:e1e7a34d-b968-4bc8-88e5-23c2e7cc4c43@e1e7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270513T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270513T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:7c3a971f-11e7-4429-bb12-9e208cf8e4e6@7c3a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270208T133000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270208T113000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:e3d7b327-e230-402c-866e-b69d9dfef2cb@e3d7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270217T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270217T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:ec227caa-3991-4af3-8a2b-d52ee5eafae0@ec22.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260908T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260908T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:4ca8a82f-755e-4d91-bf0a-b63bf26a1e13@4ca8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270211T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270211T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:ecc9a828-0df7-4873-9025-cad470a0652a@ecc9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270511T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270511T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:1e427a49-7e93-42a9-af47-df17de1d5a7d@1e42.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261022T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261022T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:672f2ee6-aa2e-4e11-bb6c-eb1636df88f7@672f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260907T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260907T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:0f72c7e1-5e98-445c-8ac6-021ebe2f074a@0f72.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270421T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270421T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:a12deb5a-cf4c-4138-bf20-aea56b34682a@a12d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270331T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270331T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:25cefea4-6b38-416b-a46a-b86de803ddaa@25ce.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270304T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270304T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:84679f39-320e-4090-8c1a-a9ffae8b324a@8467.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261117T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261117T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:c4f1afce-9db6-4c97-9984-978dddd25c75@c4f1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270521T113000Z
-LOCATION:No Location
-DTSTART:20270521T073000Z
-SUMMARY:Examen de Ingeniería de Control en aulas  - (Tipo Escrito)
-UID:367081d6-1e06-467d-8d53-6ed87f0e4506@3670.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270625T120000Z
-LOCATION:No Location
-DTSTART:20270625T100000Z
-SUMMARY:Examen de Sistemas Inteligentes en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:eb18eda1-9104-459c-a22c-ce893f49cd77@eb18.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270128T230000Z
-LOCATION:No Location
-DTSTART:20270128T000000Z
-SUMMARY:Festividad de Santo Tomás de Aquino - Fiesta Comunidad Universitaria
-UID:fef83051-50a4-4a43-9315-552b0c252c60@fef8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270205T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270205T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:c2292946-c684-4d3e-84f9-2f80e85686c5@c229.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260928T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260928T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:3eccd86e-7df9-40bc-b008-0b938e956ef1@3ecc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270310T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270310T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:7aa9e3e4-e9be-4175-af1c-1843622f3cd7@7aa9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270319T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270319T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:e3442415-de21-4bcc-8ab5-0d52e71cb7b7@e344.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270527T220000Z
-LOCATION:No Location
-DTSTART:20270527T000000Z
-SUMMARY:Corpus Christi - Fiesta Local
-UID:6479f60c-ce1f-49c4-88c9-24a5c1f1200a@6479.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260908T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260908T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:963c46e5-6155-4a7b-8418-00f854d8f027@963c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261006T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261006T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:2f4117fc-fe7f-46f5-a899-be675e4fd42a@2f41.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270505T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270505T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:ae62d5b3-4fed-42dd-9ddd-6c846be46efb@ae62.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261127T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261127T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:45857c7a-9cc3-4ce4-b323-5d282c49bff0@4585.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260929T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260929T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:484b8d60-2188-457f-94cf-9366251f7808@484b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261104T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261104T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:483f17be-1665-4938-9aea-cb7c44ffb483@483f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261002T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261002T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:4105e198-a748-4ece-a231-ba7543cbdea7@4105.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261016T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261016T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:6a0e43d5-5a6b-4771-9ed6-31edeb369bb4@6a0e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270302T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270302T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:9c78d740-4aae-4996-a76f-4ff2e1bd2789@9c78.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270507T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270507T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:6326eb8e-42a5-4ccb-bdd4-99095a850b50@6326.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261027T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261027T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:62dddbbc-9141-4814-80a0-d24ba379c45c@62dd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261116T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261116T093000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:9d8392dd-a073-4ee2-989f-75f65e7c6ece@9d83.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260911T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260911T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:11ca3f3f-31ff-42d2-816c-c5fea3995522@11ca.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270513T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270513T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:70a75e10-2d31-4e3f-a39c-9f2ffe62c0ff@70a7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261019T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261019T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:76429cea-9085-4b8f-8b66-a7009029d58e@7642.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261202T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261202T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:c320db98-3c78-4074-ad2d-68f5cfb86248@c320.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260923T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260923T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:9e9b7f3f-58e6-4c54-a120-b4a8838a9538@9e9b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260925T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260925T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:7ca610e4-d561-492c-a4be-0c369c6bb826@7ca6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260930T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260930T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:a395c628-6696-49d1-99af-3a7b3e4f82a5@a395.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261013T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261013T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:2ac39ca4-d90c-45f2-b9a2-ab1c51c3d9fa@2ac3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261203T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261203T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:dbe6c2a7-e0b8-4950-a385-c2187574a969@dbe6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270420T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270420T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:1799b0ee-17d1-4fa6-93ee-692968ed4d94@1799.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270204T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270204T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:54075abf-15f8-480f-80bd-21e8a6b6fbaf@5407.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261007T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261007T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:4178ab11-6c73-4c53-9fe2-001de7dfbf13@4178.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261014T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261014T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:68c1e7a0-69d5-45f2-8c6a-c69c1a1bd349@68c1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270622T163000Z
-LOCATION:No Location
-DTSTART:20270622T133000Z
-SUMMARY:Examen de Control de Máquinas y Accionamientos Eléctricos en aulas  - (Tipo Escrito)
-UID:c4668443-4ca7-4074-a647-ca10e6b83876@c466.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270315T230000Z
-LOCATION:No Location
-DTSTART:20270315T000000Z
-SUMMARY:Canonización de San Ignacio - Fiesta Universidad Loyola Andalucía
-UID:ebb220af-a6d7-4c2b-9626-62a5c353376d@ebb2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270512T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270512T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:a86897b3-26d8-4d56-95ac-a83aaa5a4005@a868.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270504T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270504T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:133773da-0d5a-4e4f-bb29-e40dd08cd626@1337.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270423T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270423T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:c2ef29bb-a384-481a-bf96-45049970939f@c2ef.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270330T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270330T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:005a2823-86f1-4e27-bafa-2fe7144fbb79@005a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270225T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270225T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:4fd18879-9d28-4135-af23-9fe08a4b9239@4fd1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261130T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261130T093000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:654d0bee-4c50-41f3-a30a-9ae8ea822a48@654d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270503T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270503T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:c0d2767a-fc4a-44d5-8c58-0940086dc1ac@c0d2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261105T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261105T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:ed8c2e3c-3da0-4a6f-a41b-aa3873d9eb36@ed8c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270209T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270209T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:cf2696af-ec2e-4dd6-9065-ddfa31dedc7d@cf26.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270223T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270223T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:e9b18e7b-29c7-4556-862b-2a7dbc56e5b3@e9b1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20261214T183000Z
-LOCATION:No Location
-DTSTART:20261214T143000Z
-SUMMARY:Examen de Automatización Industrial e Instrumentación en aulas Aula A1.10  - (Tipo Escrito)
-UID:4f6907b0-9125-4f08-b641-527290289455@4f69.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261026T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261026T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:dc060034-899a-44be-8de5-258aea6e7b21@dc06.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260924T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260924T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:46051ac8-7c7c-410d-8c66-a8adbccd60de@4605.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270528T120000Z
-LOCATION:No Location
-DTSTART:20270528T100000Z
-SUMMARY:Examen de Sistemas Inteligentes en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:8f3e2b23-7ed0-4730-a9be-00faa5e949f9@8f3e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270510T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270510T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:584df776-fbcb-4016-a2ff-043004ca85fc@584d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270209T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270209T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:fa2d5de4-eaf3-4c96-9853-8cdff76c1aac@fa2d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261119T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261119T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:4f7c4bbd-7d3e-49d0-9c38-872808062f39@4f7c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261019T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261019T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:37e28593-1f86-49d3-864e-e5cbb9017065@37e2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261201T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261201T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:11c33062-75ae-4c17-bc0c-68a24eae3bff@11c3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261118T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261118T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:a9d09418-1c39-4fe4-a0f4-c9edb817ebaf@a9d0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270316T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270316T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:3f5f37a1-476d-40a4-964a-bdae7449def8@3f5f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270125T173000Z
-LOCATION:No Location
-DTSTART:20270125T143000Z
-SUMMARY:Examen de Tecnologías de Fabricación en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:3dab091d-5a4b-4dd8-83cf-cb88f9b16e5d@3dab.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260907T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260907T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:ea6fc871-dbbb-4fa2-bb35-2bfec1f3ad31@ea6f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270302T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270302T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:f43f9b6b-fc0f-4c9e-8478-062dad2fb568@f43f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270618T113000Z
-LOCATION:No Location
-DTSTART:20270618T073000Z
-SUMMARY:Examen de Ingeniería de Control en aulas  - (Tipo Escrito)
-UID:c6721449-6c60-4cf5-8f07-a459b6e76b13@c672.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270210T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270210T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:d6bfd5b7-f70c-40bb-851a-6098d3021690@d6bf.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260915T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260915T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:824b3e2c-9267-4645-9353-a201e2c3ad74@824b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261120T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261120T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:ac753d05-06ab-4978-a3b8-1135e42a1d2e@ac75.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260922T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260922T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:0bf1ad07-26e6-4c13-92cc-68671b6961ba@0bf1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261005T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261005T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:ecbc1111-d86c-4633-9634-2977eff5a160@ecbc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270311T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270311T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:ad5fb2dc-7721-415f-9ce9-1099fd9e6d87@ad5f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261020T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261020T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:71be1cd2-c6d7-40d8-a0d2-ffafd3c1107a@71be.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270211T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270211T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:ae529f59-bed1-48aa-aeb1-ce4baea92169@ae52.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261013T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261013T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:083f88fd-4a73-421d-9c93-2a9bf0227d61@083f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270201T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270201T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:f893079b-e843-45fc-8c12-a2b320a7944f@f893.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20260916T220000Z
-LOCATION:No Location
-DTSTART:20260916T000000Z
-SUMMARY:Acto de Apertura Curso 2026-2027-Grados
-UID:b87cc4a1-73b7-4207-817c-b716a99ed4e3@b87c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261110T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261110T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:bf563642-11a0-40a7-85e8-b0e4b79e0b2b@bf56.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270122T173000Z
-LOCATION:No Location
-DTSTART:20270122T143000Z
-SUMMARY:Examen de Electrónica Digital y Microcontroladores en aulas Aula A1.11  - (Tipo Escrito)
-UID:2ac19149-cd5a-437d-81fd-c95d1a97f206@2ac1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270412T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270412T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:e57fe5f0-1f4c-4463-b037-02d7007d0886@e57f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270407T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270407T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:07b67ec2-7505-4084-aeec-dcbbc1095882@07b6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270428T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270428T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:5df40855-470d-4403-a1b4-dd8375f1e8a8@5df4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261029T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261029T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:98f88080-23d3-498f-a55c-8072cec5436e@98f8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270308T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270308T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:f96c4e31-eb2b-4bc2-ac07-0501f9b03d7e@f96c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270225T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270225T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:16361394-f6bd-49e3-81bb-a60679f0f2da@1636.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261126T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261126T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:6e136aa0-a069-4a6c-a3c7-498c590613be@6e13.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270506T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270506T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:4344d464-e18c-46ec-8a0b-4962eea888b1@4344.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261023T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261023T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:21caa30e-f419-47c3-a2bc-d00c17290360@21ca.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270417T220000Z
-LOCATION:No Location
-DTSTART:20270414T000000Z
-SUMMARY:Feria de Abril - Fiesta Local
-UID:fb9b5be6-9948-4d16-bf41-12e2d66de2a2@fb9b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270427T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270427T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:16a3e308-07a2-409f-b3d7-f96fc4536ee9@16a3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261015T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261015T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:db8e96f7-bb70-4c31-99a3-38a47b3e6e83@db8e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270623T123000Z
-LOCATION:No Location
-DTSTART:20270623T073000Z
-SUMMARY:Examen de Electrónica de Potencia en aulas  - (Tipo Escrito)
-UID:16734769-1abb-4115-a843-46118335e256@1673.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270422T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270422T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:72362617-ec25-4324-be5b-85a9d2b35064@7236.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270218T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270218T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:73f18d06-02fc-4d45-a032-efc3fe1129fd@73f1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261005T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261005T083000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:757aeea5-a7d1-45cd-8a72-7076c8434714@757a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260910T103000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260910T083000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:f7644c62-2437-47f3-b37c-fcdaaca37a7f@f764.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20261217T173000Z
-LOCATION:No Location
-DTSTART:20261217T143000Z
-SUMMARY:Examen de Electrónica Digital y Microcontroladores en aulas Aula A1.11  - (Tipo Escrito)
-UID:e60cf1a5-fe54-46d3-9c06-bc5a312d515c@e60c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270329T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270329T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:0218971d-7173-4a8f-8ecd-8b3d54f6a94d@0218.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270409T103000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270409T083000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:f8ac8482-4a2a-40b6-be53-7a61a71456fb@f8ac.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270421T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270421T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:e42fa6e4-d3ae-42a3-8b8e-ba2af387732b@e42f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260921T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260921T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:f05ac641-4441-4b22-a25f-e4f734468688@f05a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270201T133000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270201T113000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:366a8155-7063-4e03-81ae-610be610bc99@366a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270204T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270204T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:3328db32-9b83-4cef-8e32-b87a58552a99@3328.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270525T163000Z
-LOCATION:No Location
-DTSTART:20270525T133000Z
-SUMMARY:Examen de Control de Máquinas y Accionamientos Eléctricos en aulas  - (Tipo Escrito)
-UID:934a15f2-82f9-4b94-9a5a-5664e6321d7a@934a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270420T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270420T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:d5289b45-05cb-44b0-a914-d6ee365c84e9@d528.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261109T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261109T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:e4fd3ea7-0548-43d8-80ad-8cfe98f3e637@e4fd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270506T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270506T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:98df5d18-9128-4d1a-9e78-4507002fbceb@98df.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270305T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270305T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:02b2f85c-e593-40d7-871a-ea87b7c7a715@02b2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260914T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260914T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:5e069d9a-db6d-48bc-8083-4ae1cdb2e116@5e06.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270303T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270303T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:b78dddc6-56ac-45e9-a1eb-067f4fdb295c@b78d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270309T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270309T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:6d3c9540-59be-4767-b3cb-7e7e5052c4ab@6d3c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260928T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260928T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:e7dcd62a-ed79-4f75-83d2-7825542acebd@e7dc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270428T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270428T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:5a271c3e-c832-4104-8b4a-f0cd54a7bf37@5a27.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270408T103000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270408T083000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:f420a23b-42dc-4deb-9da6-ca5a290544ec@f420.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261124T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261124T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:46b70b19-3e14-4462-88e5-e68ce127ac6f@46b7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20260930T103000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260930T083000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:ef97c237-51d4-41bc-8700-28faa44defc7@ef97.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20261113T113000Z
-LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261113T093000Z
-SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:776bfaca-078b-4dbc-83a8-e82fa28c78f3@776b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270412T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270412T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:3ac61186-41a7-4fd6-9d00-a3c21e6ca2f7@3ac6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270212T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270212T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:0cde5b80-5a71-4e07-b13e-f6d76837f49d@0cde.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270602T123000Z
-LOCATION:No Location
-DTSTART:20270602T073000Z
-SUMMARY:Examen de Electrónica de Potencia en aulas  - (Tipo Escrito)
-UID:c8165e83-b2ac-423a-b578-9d1a827671ac@c816.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270216T133000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270216T113000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:4fa5754c-ec86-4f7a-9c99-90ac97b1c7d5@4fa5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270413T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270413T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:38a48e92-1189-417a-8e4c-bf7ba14ec144@38a4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270210T113000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270210T073000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:57b6af4e-c967-4cc0-9010-e5f4e3eb0b6c@57b6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261124T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261124T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:bb93d996-9831-431b-9203-3c39d407dafd@bb93.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261104T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261104T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:85e0728f-97f8-407c-bdbb-55945efc3a07@85e0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270311T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270311T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:aeded05a-98c8-46a3-a2de-a1aef2061c5f@aede.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270218T113000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270218T093000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:6c772155-7ab0-42eb-ac83-4da075557ad3@6c77.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270413T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270413T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:930785a7-4ebb-4dc9-8986-51cd7c2f5e22@9307.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261110T113000Z
-LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261110T093000Z
-SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:b4139c7f-07fa-4e61-b039-5d171a2bf774@b413.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270505T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270505T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:7f3ca10f-399b-4b18-875f-b5674454d91e@7f3c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270202T113000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270202T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:162efdda-cadc-4bab-9d9c-5cb2e5ed82cc@162e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261111T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261111T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:30ddd18a-a20e-44ff-aab7-89a3fc5b03fd@30dd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270203T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270203T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:05c5ab10-ae91-4b06-9703-a8568e242d12@05c5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270112T123000Z
-LOCATION:No Location
-DTSTART:20270112T083000Z
-SUMMARY:Examen de Robotics en aulas Aula Informática C1.10  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:f526a774-ca66-4927-a3bf-4317758a58e8@f526.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261028T133000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261028T113000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:d2a0ae59-41d3-4376-85b4-e429fed0498e@d2a0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20261103T093000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20261103T073000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:48034227-4366-41e3-8d7c-4a52aaa78010@4803.org
+UID:c7667427-36b4-41a1-bd14-9367f3463822@c766.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
@@ -1735,135 +31,23 @@ DTEND:20270518T123500Z
 LOCATION:No Location
 DTSTART:20270518T073500Z
 SUMMARY:Examen de Informática Industrial y Comunicaciones en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:185d8560-2ac2-41ca-99c0-cb6cd6d42db9@185d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20261102T230000Z
-LOCATION:No Location
-DTSTART:20261102T000000Z
-SUMMARY:Festividad de Todos los Santos - Fiesta Nacional
-UID:37c5b172-216a-46b5-85f6-8fd709931d9a@37c5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20260909T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20260909T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:f347cf2c-2733-403a-b687-7fe78b277e07@f347.org
+UID:a4e0e879-94d5-415c-ad0b-1e6bb82c0397@a4e0.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
-DTEND:20260917T103000Z
+DTEND:20260925T103000Z
 LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20260917T083000Z
+DTSTART:20260925T083000Z
 SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
-UID:d6aec0a7-b9b9-41af-85df-73828fc4f89d@d6ae.org
+UID:7a635860-7532-4c79-9985-b57e3231c0c0@7a63.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270317T133000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270317T113000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:7d1c72f5-778a-4c87-9c24-c8833f7166d3@7d1c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
-DTEND:20261021T123000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20261021T103000Z
-SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:3ecd0005-13b8-449d-8551-b9c60ae37edf@3ecd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20261208T230000Z
-LOCATION:No Location
-DTSTART:20261208T000000Z
-SUMMARY:Festividad de la Inmaculada Concepción - Fiesta Autonómica
-UID:3fea4420-7b86-4031-9af1-675e8d809f5b@3fea.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270405T123000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270405T103000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:dfb9de5f-9de5-4a28-87e6-dd7d3ab88741@dfb9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270330T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270330T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:29d6b20c-d774-496e-86d5-1e710a700970@29d6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270329T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270329T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:b32f2c59-4d90-4c45-915d-1bc0ce025f06@b32f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
-DTEND:20270406T123000Z
-LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
-DTSTART:20270406T103000Z
-SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
-UID:580210b4-0e48-4acd-bb72-e02c617c83cb@5802.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270512T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270512T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:34c1f09f-55e5-4ac7-88f2-dfdf56865119@34c1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270219T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270219T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:b9bc1d37-14f4-4afe-911b-1c2b1950b16a@b9bc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270406T103000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270406T083000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:eade9541-9211-40b5-bdd0-167f108717f7@eade.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
-DTEND:20270118T183500Z
-LOCATION:No Location
-DTSTART:20270118T143500Z
-SUMMARY:Examen de Automatización Industrial e Instrumentación en aulas Aula A1.10  - (Tipo Escrito)
-UID:de904386-f77c-4778-9b89-d17c061b70bf@de90.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
-DTEND:20260915T083000Z
-LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
-DTSTART:20260915T063000Z
-SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:6f505223-776d-4a58-bbcc-8a3af387da9b@6f50.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270226T113000Z
-LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270226T093000Z
-SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:2cd3f5f0-0fd2-4fb3-b863-03197d82316f@2cd3.org
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20260910T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260910T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:eb252ce5-03d4-4d9f-96e0-4a2861381e67@eb25.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
@@ -1871,15 +55,95 @@ DTEND:20270130T123000Z
 LOCATION:No Location
 DTSTART:20270130T083000Z
 SUMMARY:Examen de Robotics en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
-UID:bbcbbc78-1b43-435c-8263-9a1ce4fa18be@bbcb.org
+UID:c108c32e-9297-429c-8b42-1c4906032478@c108.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270215T113000Z
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261103T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261103T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:78021505-a338-4551-9e8f-7619d14ee696@7802.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270318T133000Z
 LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270215T093000Z
-SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:3c1235a8-5257-4e5d-92a3-a98c537b5964@3c12.org
+DTSTART:20270318T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:b36b2a07-8864-41a5-bae9-d4f756fbb1d7@b36b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270122T173000Z
+LOCATION:No Location
+DTSTART:20270122T143000Z
+SUMMARY:Examen de Electrónica Digital y Microcontroladores en aulas Aula A1.11  - (Tipo Escrito)
+UID:f8a8d71c-f311-44df-b94a-c4afaa20c608@f8a8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260907T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260907T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:da758108-370c-4e3b-bf17-0986647107dc@da75.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260914T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260914T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:e0ab073a-2a6c-4e5a-ae98-e48d14fe17e4@e0ab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260930T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260930T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:dd6b702f-2218-4b64-9b15-a6a5f6956911@dd6b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270406T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270406T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:bfe7094f-55c7-43a4-acdf-9413b1ae76d3@bfe7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270128T230000Z
+LOCATION:No Location
+DTSTART:20270128T000000Z
+SUMMARY:Festividad de Santo Tomás de Aquino - Fiesta Comunidad Universitaria
+UID:dbaf1c5b-2bcf-4b4d-aabc-998ba7ccc5dd@dbaf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270209T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270209T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:8374b0bb-5c35-4b41-b9f0-fa776632aec8@8374.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261028T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261028T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:4e266a58-12b6-4b42-8d24-d95bd57a0225@4e26.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: Práctica \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: True\nExam: False
+DTEND:20261007T083000Z
+LOCATION:Aula Informática C1.08 (Edificio Central - Campus Sevilla)
+DTSTART:20261007T063000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula Informática C1.08 (Edificio Central - Campus Sevilla) 
+UID:6c66ce6f-aa2b-48e3-a7d4-b34fe512d7da@6c66.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
@@ -1887,15 +151,55 @@ DTEND:20261028T113000Z
 LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
 DTSTART:20261028T093000Z
 SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:ff6bec6d-29be-49ee-b1df-49496dc4b961@ff6b.org
+UID:05ebe7c2-60d3-47ca-9230-5070cec72371@05eb.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
-DTEND:20270501T220000Z
-LOCATION:No Location
-DTSTART:20270501T000000Z
-SUMMARY:Celebración Día del Trabajo - Fiesta Nacional
-UID:44167316-bb29-410b-845e-79c92b2b6648@4416.org
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261104T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261104T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:1ab93db7-6f1d-4e75-b057-2f18acb9d1d5@1ab9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261117T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261117T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:69515691-c61d-4ee2-b8d8-14c6d986727d@6951.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261111T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261111T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:9e89511a-eb3c-4cb2-b604-22fa294f1192@9e89.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270209T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270209T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:246d748e-768d-43aa-9d21-1d8f129e9761@246d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270201T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270201T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:13eed521-5fd9-4d91-9a96-24493188f56b@13ee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270223T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270223T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:aa6a35ba-a539-4e5f-b66d-f82c425cee5c@aa6a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
@@ -1903,47 +207,119 @@ DTEND:20261116T093000Z
 LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
 DTSTART:20261116T073000Z
 SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:ae46789d-fcde-45ec-a85e-5e33971aa933@ae46.org
+UID:96e00c88-44b5-418b-9f0d-eb8593422c3a@96e0.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
-DTEND:20270429T123000Z
-LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270429T103000Z
-SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:e957dfbf-da51-4f5a-828f-73e96cebc748@e957.org
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270511T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270511T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:785d2a66-9f8d-4197-bad1-c5cfb0f14161@785d.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
-DTEND:20270331T103000Z
-LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
-DTSTART:20270331T063000Z
-SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
-UID:89926ae1-47ea-41f5-a1a3-c0b4daccaaf8@8992.org
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270513T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270513T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:f497673c-44b3-4594-9cef-19c399ec5cf6@f497.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270422T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270422T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:85e3f428-46eb-4220-9334-9fd8e45ea600@85e3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20261214T183000Z
+LOCATION:No Location
+DTSTART:20261214T143000Z
+SUMMARY:Examen de Automatización Industrial e Instrumentación en aulas Aula A1.10  - (Tipo Escrito)
+UID:4d52c949-caec-4929-a6c8-feb36a4deb93@4d52.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270420T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270420T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:0751680e-8742-429d-9dcb-99fa3f6beb6c@0751.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
-DTEND:20270312T113000Z
+DTEND:20270510T123000Z
 LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
-DTSTART:20270312T093000Z
+DTSTART:20270510T103000Z
 SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:bdc0b4ba-0cdb-4fa0-8768-62d30491e216@bdc0.org
+UID:d46f8bd0-7b76-4826-8373-428b602a3da6@d46f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20260917T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260917T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:95d105f9-7356-4143-b4d4-f9bf8df0f039@95d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270430T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270430T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:9da229a5-cd43-4401-b3cf-b8217bb49b76@9da2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270527T220000Z
+LOCATION:No Location
+DTSTART:20270527T000000Z
+SUMMARY:Corpus Christi - Fiesta Local
+UID:6676349a-476d-4be0-aecf-770bc7c186ae@6676.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270219T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270219T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:a2e0b6c4-9858-4ec9-a83d-40f2a3ada0e2@a2e0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261006T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261006T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:56f1da74-5262-4125-ade9-870e91b3efcf@56f1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270419T103000Z
+DTEND:20270208T113000Z
 LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270419T083000Z
+DTSTART:20270208T093000Z
 SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:13a57058-7b87-478b-9758-784ff889b101@13a5.org
+UID:ac69f96c-cd94-4439-835e-a24361c8e57f@ac69.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
-DTEND:20270511T103000Z
+DTEND:20270309T113000Z
 LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
-DTSTART:20270511T083000Z
+DTSTART:20270309T093000Z
 SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
-UID:fa6adceb-9426-4c53-ac92-09ae183d4dbb@fa6a.org
+UID:23a3426c-c550-4eec-bc89-a00f523b747b@23a3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261201T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261201T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:b27bc5fb-4bab-4eb6-98ce-0c9afa282606@b27b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
@@ -1951,23 +327,479 @@ DTEND:20270215T133000Z
 LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
 DTSTART:20270215T113000Z
 SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:bb42ebd0-54f0-4b98-9c58-17db6fe49360@bb42.org
+UID:63fb9d61-24f3-4e85-bb7f-280aa9a503d3@63fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270312T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270312T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:291b9300-df20-499b-bddd-1906517a8f3f@291b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270528T120000Z
+LOCATION:No Location
+DTSTART:20270528T100000Z
+SUMMARY:Examen de Sistemas Inteligentes en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:89334207-a61c-46ee-9109-0d929a902155@8933.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270407T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270407T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:65494818-98ab-4e59-bf0b-5a5fee7458fe@6549.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270210T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270210T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:4b3b4760-8a0b-4d48-8c3b-bffe555c47d4@4b3b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270317T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270317T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:7f59473b-2274-4a6b-929d-1989cb83b2b9@7f59.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261117T113000Z
+DTEND:20261104T113000Z
 LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261117T093000Z
+DTSTART:20261104T093000Z
 SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:3dc4024b-93ae-44c8-a852-e5d5e933923c@3dc4.org
+UID:1a618bc4-2607-4f45-b27a-14b1afee581d@1a61.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270512T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270512T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:909c0476-888f-4b70-a6ad-892aa753e881@909c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270311T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270311T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:73adfe25-fca1-4f4b-9ac6-9d7b2db5bf3b@73ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270622T163000Z
+LOCATION:No Location
+DTSTART:20270622T133000Z
+SUMMARY:Examen de Control de Máquinas y Accionamientos Eléctricos en aulas  - (Tipo Escrito)
+UID:df18e6a2-1d46-44ab-ab55-2907ee1ff377@df18.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270106T230000Z
+LOCATION:No Location
+DTSTART:20261223T000000Z
+SUMMARY:Periodo vacacional de Navidad
+UID:92f04adb-883a-476f-853c-1cc385be998d@92f0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270217T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270217T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:a2921d50-5861-4805-be9d-2a066b9b4689@a292.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270329T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270329T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:6e96fc5d-f12f-4cd5-9709-aa14b26160b4@6e96.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270212T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270212T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:3269477b-758d-4887-ba1f-f44be87ea4aa@3269.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270409T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270409T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:02dc6624-afe0-42e5-9fb7-e0f85b002474@02dc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270316T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270316T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:023c55e1-efe0-40af-838d-0c4cbba992f1@023c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20261217T173000Z
+LOCATION:No Location
+DTSTART:20261217T143000Z
+SUMMARY:Examen de Electrónica Digital y Microcontroladores en aulas Aula A1.11  - (Tipo Escrito)
+UID:797dc42e-8ffe-435a-8dbf-7f46353f67af@797d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270614T123000Z
+LOCATION:No Location
+DTSTART:20270614T073000Z
+SUMMARY:Examen de Informática Industrial y Comunicaciones en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:48d0d533-8d99-4b37-a6f0-7cd3ba3289f4@48d0.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
-DTEND:20261202T113000Z
+DTEND:20261027T113000Z
 LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
-DTSTART:20261202T093000Z
+DTSTART:20261027T093000Z
 SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
-UID:64b1643c-00ef-4ecc-975b-8a4dfc1e51eb@64b1.org
+UID:c1b47142-8b6c-49a5-9541-d9f218927895@c1b4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270223T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270223T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:e3487270-0880-4cfe-aabc-553caff935a9@e348.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270118T183500Z
+LOCATION:No Location
+DTSTART:20270118T143500Z
+SUMMARY:Examen de Automatización Industrial e Instrumentación en aulas Aula A1.10  - (Tipo Escrito)
+UID:2e21654e-2f4e-4fe3-8f3e-5966a2fa4a4d@2e21.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270201T133000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270201T113000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:5f58fcb1-2b1c-43f7-b3c2-b05b230c525a@5f58.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261019T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261019T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:2b6834f8-e7d0-4e70-8cd0-92bbc62f8a31@2b68.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270413T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270413T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:f47adf98-293f-4153-abcd-f866e47f061d@f47a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270423T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270423T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:f034576f-cf16-4100-937b-1ee979e46dc5@f034.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270506T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270506T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:35c3fbd9-ce98-4e85-b24b-c3b55ac96dc3@35c3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261110T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261110T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:1f0342cf-8a74-42bc-8bcb-1a38a13aba4f@1f03.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270401T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270401T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:9dafac99-cd1b-47c2-821f-168d943d8632@9daf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260908T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260908T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:f02add13-c999-4eea-8f35-1bd0413be4dc@f02a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270408T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270408T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:0de83553-39d6-48a4-82aa-b98b255a4c87@0de8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20260924T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260924T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:d952e670-eb54-42cf-b15f-2b90777697da@d952.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261125T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261125T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:c024d0b7-fa60-4325-9e7c-621ea8d177d0@c024.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270421T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270421T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:8166ef11-a25e-4870-9114-099ae6af6d2b@8166.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270319T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270319T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:84597153-b8d0-4e7c-81a0-ad9e35324260@8459.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270205T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270205T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:075cd72a-d3e3-41a3-abfe-79bf1cfe1c77@075c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270623T123000Z
+LOCATION:No Location
+DTSTART:20270623T073000Z
+SUMMARY:Examen de Electrónica de Potencia en aulas  - (Tipo Escrito)
+UID:05daf607-0727-427c-af94-8572cadcc290@05da.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20261012T220000Z
+LOCATION:No Location
+DTSTART:20261012T000000Z
+SUMMARY:Festividad de Nuestra Señora del Pilar - Fiesta Nacional
+UID:eab1de7f-60e8-43df-9ab5-042d60a892de@eab1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270512T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270512T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:237d69e3-6557-4a31-a386-918641544331@237d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261007T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261007T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:3475c7b6-226b-415c-8686-778739621b92@3475.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260914T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260914T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:d0e327b5-8ef9-4926-b57a-cea9580a5416@d0e3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270428T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270428T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:e0187c1c-0999-4979-a743-46561faad4dc@e018.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20261208T230000Z
+LOCATION:No Location
+DTSTART:20261208T000000Z
+SUMMARY:Festividad de la Inmaculada Concepción - Fiesta Autonómica
+UID:b3606ade-a7d8-41e7-a0db-c2ea1c2e0e6c@b360.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270308T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270308T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:ff15f103-ebc7-4e4e-98ce-2e25d5dcc9af@ff15.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270504T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270504T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:c84732fe-73df-4697-96c0-2cb4bef372d4@c847.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270224T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270224T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:59b17965-074f-4016-b43f-c6916074c2bc@59b1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270218T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270218T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:9b9affe9-5ad8-449f-ad5c-723350498474@9b9a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260908T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260908T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:227b3cff-9050-45a5-895c-06cb10b1f2f3@227b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270309T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270309T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:7c1f6391-fe8d-45f4-8665-5bde0fdeb84a@7c1f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270225T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270225T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:4d4fe718-8082-4f80-9ff4-d47db5317060@4d4f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270215T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270215T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:83ed23f0-353a-4397-86f9-24875ad1185e@83ed.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270317T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270317T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:7945d8d5-7143-49be-9822-e31c11882b02@7945.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261007T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261007T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:313a878d-78f7-427d-84b2-1053b81a7299@313a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270401T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270401T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:032fb492-c6bc-42c7-9024-8d3277b0cb00@032f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260915T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260915T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:fe0c6225-7774-4eb1-90e1-58e5b5ec9d00@fe0c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261118T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261118T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:5723d362-3152-42d2-b46b-7db1cc3b3958@5723.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261112T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261112T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:4bfdf425-60b7-4860-aaef-9f5211ccc9af@4bfd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270216T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270216T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:b9960571-c536-4fe5-b256-5530a5caafb1@b996.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20261207T230000Z
+LOCATION:No Location
+DTSTART:20261206T000000Z
+SUMMARY:Día de la Constitución - Fiesta Nacional
+UID:b27ea08a-3cf7-48ae-a228-f7ac381dbb78@b27e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270412T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270412T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:e483a342-cea0-4f2c-b0c0-79a406dd57dd@e483.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261009T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261009T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:ce8d40ee-3d94-47ed-bfa7-7c9c33c5ed36@ce8d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
@@ -1975,7 +807,1063 @@ DTEND:20270308T133000Z
 LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
 DTSTART:20270308T113000Z
 SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
-UID:e1e95f77-e1ab-4ee2-9942-cb478944c8ca@e1e9.org
+UID:4f388464-1f21-4dff-81c3-e88601320199@4f38.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270302T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270302T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:35ff31db-e8ac-4abc-8fe2-5fd43eed43e4@35ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261026T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261026T093000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:56a20f9e-be29-4ac6-9346-2e7e71e87d11@56a2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261123T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261123T093000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:cedba9f5-fe05-4784-afbb-b53e5d92ed45@cedb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261020T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261020T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:adf7974f-ae35-4091-9778-a866de24e0d9@adf7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270514T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270514T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:79d186cb-a1e0-46bf-b3f8-f7c270abfe2d@79d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270315T230000Z
+LOCATION:No Location
+DTSTART:20270315T000000Z
+SUMMARY:Canonización de San Ignacio - Fiesta Universidad Loyola Andalucía
+UID:6e9840a8-a53a-4855-963f-5aa547732365@6e98.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270202T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270202T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:d0622217-fd79-49e2-9458-b9f41985fe99@d062.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260928T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260928T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:23adb129-2e03-4abd-839c-75523a6f7f56@23ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270329T123000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270329T103000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:a19f52cc-4ed9-4ea3-83e8-ff0f4a54f978@a19f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270405T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270405T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:5c6fba71-fb63-4de1-b440-f65f028a0c78@5c6f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261020T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261020T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:17651e39-b1fb-4eb5-983e-3fb5d03144dd@1765.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270310T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270310T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:604f8c17-95e1-46bc-851a-24530d614388@604f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261013T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261013T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:8f72dadc-83a3-482b-9860-87743cfca33c@8f72.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261127T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261127T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:bf9217a3-6892-4071-8f59-8a41649c1c33@bf92.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270208T133000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270208T113000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:5dba65bd-a1b6-4fe1-9a39-de0b8ed36584@5dba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270405T123000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270405T103000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:873e324d-38c1-4212-ac0b-4360f3a97dc8@873e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270330T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270330T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:de53b614-b0e6-4ea7-81d6-c5860b064d25@de53.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270420T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270420T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:babddd43-3b34-4570-9d9e-cef5f8c71dec@babd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270407T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270407T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:ace50499-a80f-401c-a7cd-dd729b393ede@ace5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270521T113000Z
+LOCATION:No Location
+DTSTART:20270521T073000Z
+SUMMARY:Examen de Ingeniería de Control en aulas  - (Tipo Escrito)
+UID:db916a56-a450-4264-8820-9ae6f39bded3@db91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270222T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270222T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:05a9fca3-b10d-40e2-b9a6-2a98bdb241b4@05a9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261203T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261203T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:aa17487f-394c-4482-8aea-c9ffc6ba6b34@aa17.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270331T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270331T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:ec8d6691-407f-448c-b8db-5911733c8280@ec8d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261113T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261113T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:5e92c260-a656-49f0-aebf-726f60d4a66e@5e92.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270202T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270202T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:345e6e15-2326-4c66-bf48-a2bd74e7193d@345e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270422T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270422T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:3bc7aee9-2365-46a0-a2c0-d5ac0f9ebedb@3bc7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261105T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261105T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:5ca98a34-84f8-428d-afc8-31ca1963416c@5ca9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261125T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261125T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:14d481e2-1c17-41f7-81c3-c190e293d548@14d4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261005T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261005T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:52b30dc6-a1d1-4145-8e9a-b4e97990ea1f@52b3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260928T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260928T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:3e0a886b-8dbb-4b54-b658-a9d2a63d4f6a@3e0a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261130T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261130T093000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:acd416ca-f15f-4b72-b4d2-be7b6b111702@acd4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270503T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270503T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:b3c49183-4597-45ac-b362-027449149e44@b3c4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270305T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270305T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:ccb09897-4d42-413a-ab15-97e0e53dca3e@ccb0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261013T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261013T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:d1166b3e-af37-4de1-a26e-1314164328ab@d116.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260915T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260915T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:325c1966-4d73-422e-9a23-3822dab36643@325c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260909T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260909T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:26e6dfbd-b40a-4af7-9c23-4f9e97bd7708@26e6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261111T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261111T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:e8b19a48-2710-4e92-9cb4-a72317052438@e8b1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270429T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270429T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:2c91744d-f1ca-4a15-bb08-2212080f49a1@2c91.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270501T220000Z
+LOCATION:No Location
+DTSTART:20270501T000000Z
+SUMMARY:Celebración Día del Trabajo - Fiesta Nacional
+UID:47ac4719-f587-4920-b5ab-a0dc7bca8cc1@47ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20260911T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260911T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:5cce1c0a-932b-42c1-89a9-9de568304912@5cce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270505T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270505T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:e46b25f2-af17-43cb-af76-3e7587169541@e46b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270302T133000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270302T113000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:25ba1330-51aa-4758-a441-cbfb9971701a@25ba.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270204T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270204T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:8608bf81-64ca-467e-a2de-5a21a4258c0f@8608.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270318T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270318T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:4c01bfe7-c169-4bfd-b53c-246b7fed96ef@4c01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261202T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261202T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:b4eaedcf-84e2-4ffd-9e98-98ffb074b70e@b4ea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270419T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270419T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:7a7b327a-095c-4559-8c2a-9e89c9242ca7@7a7b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261124T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261124T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:d662b44b-e4d7-4c07-828b-d79b3db87731@d662.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270217T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270217T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:062713e0-e308-4d97-92e1-9e95921d878d@0627.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261117T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261117T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:fc67047b-79e0-4a1f-9d72-34215c120ac4@fc67.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270125T173000Z
+LOCATION:No Location
+DTSTART:20270125T143000Z
+SUMMARY:Examen de Tecnologías de Fabricación en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:220073de-342d-4588-b7e7-7cc3ae9a4357@2200.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270413T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270413T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:d233e78f-eaed-47e5-8e8e-7555bd5b7e9d@d233.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260909T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260909T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:2bfb1e8e-dac2-4e08-a8a0-e5bf0ff521d5@2bfb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270303T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270303T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:be641519-8f9a-45cd-b8dc-d2e5ed3c768e@be64.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270426T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270426T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:6c0ae707-49e3-4ffc-8c1c-668b8a91546a@6c0a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270525T163000Z
+LOCATION:No Location
+DTSTART:20270525T133000Z
+SUMMARY:Examen de Control de Máquinas y Accionamientos Eléctricos en aulas  - (Tipo Escrito)
+UID:7e6c7c38-2f71-47be-8713-5ab00db15342@7e6c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261109T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261109T093000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:f909ea22-1068-4033-9d33-669e744c7a0d@f909.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270225T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270225T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:e836dd2b-9009-45ab-bfde-24f0e6f0667c@e836.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270507T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270507T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:39445f4f-0910-457d-a2f8-9e29697c1b99@3944.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270602T123000Z
+LOCATION:No Location
+DTSTART:20270602T073000Z
+SUMMARY:Examen de Electrónica de Potencia en aulas  - (Tipo Escrito)
+UID:a68563b6-6437-47c2-a5ab-27585808bd9d@a685.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270419T123000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270419T103000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:15fe4bbe-6c04-4150-bd85-bf7d261446e6@15fe.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270311T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270311T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:c0b6b76d-1644-4eeb-b377-8dfd8d3b2f72@c0b6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270310T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270310T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:a04ffa16-33fe-4d19-8947-49b3be834ab9@a04f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270408T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270408T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:eacb50ce-bb0a-4ac4-9252-dd5578e4041c@eacb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270226T113000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270226T093000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:75d39657-95f5-4f83-9677-59f02d133ae7@75d3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261021T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261021T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:80b37034-2a4c-45d8-8f31-f4a34fa490f2@80b3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261118T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261118T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:c9af7c4b-6bd8-4673-834e-8471e736dabf@c9af.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20261102T230000Z
+LOCATION:No Location
+DTSTART:20261102T000000Z
+SUMMARY:Festividad de Todos los Santos - Fiesta Nacional
+UID:6733aa34-2441-401c-835b-4654320b3a9e@6733.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261006T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261006T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:3c909c02-1c17-4ef7-b6b4-cb9fb21f511c@3c90.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261126T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261126T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:317a74c3-9fba-4126-9b10-41f33410d033@317a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261015T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261015T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:7582d70d-af20-41f0-8ec5-884a389533ae@7582.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270426T123000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270426T103000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:04a99e77-e308-4822-9cdc-9085e66c1358@04a9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261008T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261008T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:7dc8881f-14e4-49d5-ac72-881641ccc1cb@7dc8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261201T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261201T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:3506954a-9afd-41e9-8d88-e9e02393eca2@3506.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270412T123000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270412T103000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:66889904-e395-4bff-811c-dc04871d8581@6688.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270216T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270216T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:70e908d8-cc39-4be9-b92d-017ab9a3c845@70e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260922T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260922T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:4c93e033-3607-4ea6-bbbd-d842b0807400@4c93.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270406T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270406T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:fb47016e-7250-4304-9a4b-503c274e5fff@fb47.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270421T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270421T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:c2662359-80cb-4313-b29e-7630e6a650aa@c266.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270504T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270504T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:e611a22e-8d31-4dd0-959d-3fd6c195645f@e611.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270112T123000Z
+LOCATION:No Location
+DTSTART:20270112T083000Z
+SUMMARY:Examen de Robotics en aulas Aula Informática C1.10  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:d84fc890-7801-463a-bfd1-2cbc23192812@d84f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261116T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261116T093000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:0a7e2765-88e9-4221-ace2-2740dadef059@0a7e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261014T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261014T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:cea299ec-b438-4b39-a921-973bf4b711c6@cea2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260930T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260930T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:e24c0e9b-abf1-4f82-8abe-9730716fa714@e24c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261014T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261014T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:03e4d8e1-e3a4-4c2e-b8da-a3c314a9b6a2@03e4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270204T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270204T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:ce51c5c8-4921-4054-a02b-6312bd38e7e0@ce51.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261030T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261030T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:da342cb5-16b1-420d-bafa-f50d23f97e21@da34.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270211T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270211T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:6539d831-0459-48b3-9bd4-669b1fd29be4@6539.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270328T220000Z
+LOCATION:No Location
+DTSTART:20270322T000000Z
+SUMMARY:Vacaciones de Semana Santa
+UID:21d9fd57-b3b9-4840-98b0-c3e6cd8154c4@21d9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261023T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261023T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:51bc3372-0b68-4915-942d-9e3de21b1af4@51bc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261103T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261103T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:4f866fb3-978a-4387-8398-e6a91e59e574@4f86.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270506T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270506T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:312b7ab8-3cfb-4825-b7fa-9306f2f8336c@312b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261123T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261123T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:fde512a4-e6d0-44f1-b613-d615fbe62c1f@fde5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261110T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261110T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:cc9027a5-5d99-497b-9310-98399b2b627e@cc90.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261204T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261204T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:bc1d5686-8b72-4f32-980f-845e5a19e3b8@bc1d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270511T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270511T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:c4a24cd1-f8d9-486b-8f80-8aeb168df525@c4a2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261026T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261026T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:52d0a16c-12f1-4e44-9058-4258d488fd82@52d0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270304T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270304T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:93af15a7-8fab-45dd-aa71-017eaa2c9cb4@93af.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261019T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261019T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:ebca39ef-12f0-4311-9403-2adbc90ada1f@ebca.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261021T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261021T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:a1848e68-8ec3-4427-b9a5-904f6b2ccdb9@a184.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260923T123000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260923T103000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:619816a7-c16d-4423-9818-a0bbfd55523f@6198.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261022T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261022T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:a1b07134-5562-42d4-9e4d-ee6f650e9235@a1b0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270218T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270218T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:596ed8eb-4596-46ee-a74a-3a0c5399ac56@596e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270211T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270211T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:5cf7730c-c507-41d0-944e-db2d485e8d81@5cf7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261130T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261130T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:6b42d547-d48b-42d2-a887-990a9e24a832@6b42.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20260921T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20260921T083000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:37be48ff-886a-4f48-b2c0-4a1a245a341a@37be.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270224T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270224T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:89519fc6-8d9f-4a6c-8d9e-551c1d2a4ab1@8951.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270402T103000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270402T083000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:3b46d86f-7baf-472f-909d-1bb323b99d4c@3b46.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270417T220000Z
+LOCATION:No Location
+DTSTART:20270414T000000Z
+SUMMARY:Feria de Abril - Fiesta Local
+UID:e7e442b7-18b1-4763-a086-93fb9284fdf7@e7e4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260922T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260922T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:df837ae7-58f3-4caa-8ca4-d496ce853d4a@df83.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270331T103000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270331T063000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:6645312b-e4d4-4562-898c-69cc3a8ece1e@6645.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Endrino Armenteros\, José Luis\; Ortiz Vásquez\, Luisa Fernanda\nObservations: False\nExam: False
+DTEND:20261202T133000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20261202T113000Z
+SUMMARY:Tecnologías de Fabricación - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:eab2e5ec-d0f3-4129-a260-0b3ce76a2e1f@eab2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270510T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270510T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:d23d517c-d4ff-41e9-8bb0-a4088d5ad0da@d23d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270203T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270203T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:b2aeebae-feff-458d-92cf-f586fa4f6c50@b2ae.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Soria Lorente\, Anier\nObservations: False\nExam: False
+DTEND:20270222T133000Z
+LOCATION:Aula A2.02 (Edificio Central - Campus Sevilla)
+DTSTART:20270222T113000Z
+SUMMARY:Sistemas Inteligentes - Grupo A / Aula: Aula A2.02 (Edificio Central - Campus Sevilla) 
+UID:af3ff998-edb6-4d9c-9e58-33f1430bb8cd@af3f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260921T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260921T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:6eaf33e7-efca-418f-984d-b2a66e908f75@6eaf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20260929T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20260929T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:77147d3b-6d92-4123-b546-0b1ff0a53db5@7714.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270330T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270330T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:8ec555b8-a027-455b-a399-0b30f75626b7@8ec5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261119T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261119T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:e5c0d632-b3fb-4380-ae63-e6080fc2c3ce@e5c0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270513T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270513T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:f5abfe4a-e49d-4a11-90d2-955e7378279b@f5ab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270625T120000Z
+LOCATION:No Location
+DTSTART:20270625T100000Z
+SUMMARY:Examen de Sistemas Inteligentes en aulas  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:5dc60ab2-328e-4bf3-86e5-92178ccd666a@5dc6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270304T113000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270304T093000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:e1b62d6c-ee27-4856-b000-c535eb05dca2@e1b6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260929T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260929T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:26f32807-d39f-415c-817d-af550b97d64c@26f3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270427T103000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270427T083000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:9c83c710-c06c-479d-af90-e6196bc9a1c4@9c83.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261120T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261120T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:6a87eb87-3868-4ab2-91a7-25f409962111@6a87.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270427T123000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270427T103000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:3980e5ff-1a73-49d4-9834-71f31bea8d35@3980.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261016T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261016T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:64693333-03ac-48db-b604-d0f850357fb3@6469.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20261124T113000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261124T093000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:be163ab0-643b-4ab4-885b-df088726fa6f@be16.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270303T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270303T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:d9655f83-4583-4e25-a9dd-44c7998a9ed8@d965.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20260903T220000Z
+LOCATION:No Location
+DTSTART:20260903T000000Z
+SUMMARY:Jornadas de Bienvenida- Grados
+UID:1d0fb455-04e8-458a-bda2-741767b06584@1d0f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20270301T230000Z
+LOCATION:No Location
+DTSTART:20270228T000000Z
+SUMMARY:Día de Andalucía - Fiesta Autonómica
+UID:0a3342e3-e1ca-45c2-8ae8-e22fd3a4814d@0a33.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Muros Ponce\, Francisco Javier\; Peralta Samaniego\, Federico Daniel\nObservations: False\nExam: False
+DTEND:20260923T103000Z
+LOCATION:Aula Informática C1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260923T083000Z
+SUMMARY:Robotics - Grupo A / Aula: Aula Informática C1.09 (Edificio Central - Campus Sevilla) 
+UID:d1432c17-b99d-4293-aa7c-e634061074f6@d143.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270203T133000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270203T113000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:e6d7a786-f535-4852-8170-b953751b9829@e6d7.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
@@ -1983,6 +1871,118 @@ DTEND:20261027T093000Z
 LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
 DTSTART:20261027T073000Z
 SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
-UID:8c2df07b-205c-4c54-a04a-8868cca31cc8@8c2d.org
+UID:5802dd4b-cd1b-4431-9f6d-68f6e7ea294a@5802.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270618T113000Z
+LOCATION:No Location
+DTSTART:20270618T073000Z
+SUMMARY:Examen de Ingeniería de Control en aulas  - (Tipo Escrito)
+UID:60532297-7f65-454a-97fc-048e77908cb0@6053.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261005T083000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261005T063000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:05c2a478-1989-4d7c-9392-ba1803c24ae6@05c2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261001T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261001T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:b0e575b1-4fc6-496d-b152-e5fd6218b0fb@b0e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261002T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261002T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:1e9ce569-d97b-4b95-a403-14bad59a835b@1e9c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: False
+DTEND:20260916T220000Z
+LOCATION:No Location
+DTSTART:20260916T000000Z
+SUMMARY:Acto de Apertura Curso 2026-2027-Grados
+UID:40554ad4-08e1-481a-b246-f51e07e762df@4055.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270428T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270428T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:3be3caf5-4a6b-4a11-9ea5-391ebc82002b@3be3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20261029T113000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20261029T093000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:f901c4a7-a005-4392-b241-e79ce22b97dc@f901.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: No description\nProfessor: No professor\nObservations: False\nExam: True
+DTEND:20270108T173000Z
+LOCATION:No Location
+DTSTART:20270108T143000Z
+SUMMARY:Examen de Tecnologías de Fabricación en aulas Aula Informática A-1.02\, Aula Informática C1.06 Mac\, Aula Informática C1.08\, Aula Informática C1.09\, Aula Informática C1.10  - (Tipo Escrito-Práctico\, Sala de Ordenadores)
+UID:d2d5f808-6bdb-4787-9d77-4590b431cbe5@d2d5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Bejarano Pellicer\, Guillermo\nObservations: False\nExam: False
+DTEND:20270505T123000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270505T103000Z
+SUMMARY:Informática Industrial y Comunicaciones - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:c5f87b69-1dee-4cd8-be5b-07906e44622f@c5f8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Salvador Ortíz\, José Ramon\nObservations: False\nExam: False
+DTEND:20270429T103000Z
+LOCATION:Aula A2.03 (Edificio Central - Campus Sevilla)
+DTSTART:20270429T083000Z
+SUMMARY:Control de Máquinas y Accionamientos Eléctricos - Grupo A / Aula: Aula A2.03 (Edificio Central - Campus Sevilla) 
+UID:df461990-ff45-428d-a2b9-fb3878a9ae8a@df46.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Pereira Martín\, Mario\nObservations: False\nExam: False
+DTEND:20260918T103000Z
+LOCATION:Aula A1.09 (Edificio Central - Campus Sevilla)
+DTSTART:20260918T083000Z
+SUMMARY:Automatización Industrial e Instrumentación - Grupo A / Aula: Aula A1.09 (Edificio Central - Campus Sevilla) 
+UID:6355173a-50db-4808-b006-37af51272269@6355.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Borja Conde\, José Antonio\; Millán Gata\, Pablo\nObservations: False\nExam: False
+DTEND:20270316T113000Z
+LOCATION:Aula Informática C1.10 (Edificio Central - Campus Sevilla)
+DTSTART:20270316T093000Z
+SUMMARY:Ingeniería de Control - Grupo A / Aula: Aula Informática C1.10 (Edificio Central - Campus Sevilla) 
+UID:df59e28b-0de6-44b5-b938-31a03f7dd902@df59.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Sánchez de la Nieta López\, Agustín Alejandro\nObservations: False\nExam: False
+DTEND:20270210T113000Z
+LOCATION:Aula C2.06 (Edificio Central - Campus Sevilla)
+DTSTART:20270210T073000Z
+SUMMARY:Electrónica de Potencia - Grupo A / Aula: Aula C2.06 (Edificio Central - Campus Sevilla) 
+UID:c5e30e58-9510-419a-a18b-7f82cba0ca4e@c5e3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Description: \nProfessor: Cañete Yaque\, Raquel\nObservations: False\nExam: False
+DTEND:20261109T093000Z
+LOCATION:A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla)
+DTSTART:20261109T073000Z
+SUMMARY:Electrónica Digital y Microcontroladores - Grupo A / Aula: A-1.16 Laboratorio de Ingeniería Electrónica  (Edificio Central - Campus Sevilla) 
+UID:ca19d493-2682-4e02-b49e-c4f309856111@ca19.org
 END:VEVENT
 END:VCALENDAR
